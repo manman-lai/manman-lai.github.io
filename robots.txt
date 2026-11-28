@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manman-lai.github.io/sitemap.xml
