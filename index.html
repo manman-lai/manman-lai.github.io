@@ -117,6 +117,18 @@ textarea{min-height:90px;resize:vertical}
 .plist .q small{display:block;font:13px Outfit,sans-serif;color:var(--mute)}
 .gmodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;margin:0 0 12px}.gmodes button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 6px;border-radius:14px;text-align:center}
 .gmodes button .e{font-size:22px}.gmodes button small{font-size:12px;opacity:.8}.gmodes button.on{background:var(--ink);color:var(--bg)}
+.ujline{min-height:58px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px;border:2px dashed var(--line);border-radius:14px;margin:6px 0 12px}.ujline.y{border-color:#2f9e44;background:#ebfbee}.ujline.n{border-color:#e03131;background:#fff5f5}
+.balloons{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;padding:18px 0 6px}
+.balloon{--c:#e03131;width:92px;height:112px;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.55),transparent 30%),var(--c);color:#fff;border:0;font-family:var(--hz);font-size:22px;position:relative;animation:bfloat 2.6s ease-in-out infinite;animation-delay:var(--d);box-shadow:0 6px 14px rgba(0,0,0,.15)}
+.balloon:after{content:'';position:absolute;left:50%;bottom:-26px;width:1px;height:26px;background:#999}
+.balloon.pop{animation:bpop .35s forwards}.balloon.pop.y{animation:none;background:#2f9e44;transform:scale(1.1)}
+@keyframes bfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}@keyframes bpop{to{transform:scale(1.5);opacity:0}}
+.errline{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end;margin:10px 0}.errline .tile.ok{background:#d3f9d8;border-color:#2f9e44}.errline .tile.no{background:#ffe3e3;border-color:#e03131}
+.mwrow{padding:10px 0;border-bottom:1px solid var(--line)}.mwslot{min-width:60px;border:2px dashed var(--line);border-radius:10px;font-family:var(--hz);font-size:20px;padding:2px 8px}.mwslot.y{background:#d3f9d8;border-color:#2f9e44}.mwslot.n{background:#ffe3e3;border-color:#e03131}.mwbank .tile.sel,.tile.sel{outline:3px solid var(--sun)}
+.boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.gbox{aspect-ratio:1;font-size:26px;font-weight:800;color:#fff;background:linear-gradient(135deg,#c8102e,#8b0a1f);border:0;border-radius:14px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.18)}.gbox.y{background:#d3f9d8}.gbox.n{background:#ffe3e3}
+.memgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.memc{min-height:86px;border-radius:14px;padding:6px;font-size:14px;line-height:1.3;background:linear-gradient(135deg,#e8a317,#c8102e);color:#fff;border:0}.memc .q{font-size:30px;font-weight:800}.memc.up{background:var(--card,#fff);color:var(--ink);border:2px solid var(--line)}.memc.up .hz{font-family:var(--hz);font-size:19px}.memc.ok{background:#d3f9d8;border-color:#2f9e44}
+@media(min-width:640px){.memgrid{grid-template-columns:repeat(4,1fr)}}
+#gwclock{white-space:nowrap}
 .gwtop{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;margin-bottom:8px}.gwbar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:14px}.gwbar i{display:block;height:100%;background:var(--sun);transition:width .25s linear}
 .gwfb{font-weight:700;min-height:1.6em}.gwfb.y{color:#2b8a3e}.gwfb.n{color:#c8102e}
 .vfb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.vfb button{font-size:20px;padding:14px;border-radius:14px}
@@ -136,6 +148,11 @@ textarea{min-height:90px;resize:vertical}
 #pyvov{position:absolute;inset:0;background:rgba(0,0,0,.78);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px}#pyvov[hidden]{display:none}
 .pyhw{margin:0;padding-left:20px}.pyhw li{margin:6px 0}
 .pygml{display:flex;gap:8px;justify-content:center;margin:14px 0}.pygml button{font-size:30px;min-width:52px;padding:8px 10px;font-family:Outfit,sans-serif}.pygml button.ok{background:#e3f6e8;border-color:#2e8b57}.pygml button.no{background:#fde4e4;border-color:#c0392b}
+.shrbtn{margin-left:8px}
+#shrtoast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:#2a1210;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;max-width:90vw;word-break:break-all;opacity:0;pointer-events:none;transition:.25s;z-index:999}#shrtoast.on{opacity:1;transform:translateX(-50%)}
+.recrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #f0e2d6}.recrow:last-child{border-bottom:0}
+.recw{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.recw .hz{font-family:var(--hz);font-size:24px}.recw .lb{color:#b3141c;font-weight:600}.recw small{opacity:.7}
+.recb{display:flex;gap:6px;flex-wrap:wrap}.recb button{padding:6px 10px}.recb .recbtn.on{background:#c0392b;color:#fff;border-color:#c0392b}
 #pylist [hidden]{display:none!important}
 .zgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:14px}
 .zcard{background:#fffaf0;border:3px solid #8c1016;border-radius:14px;padding:12px 14px;box-shadow:inset 0 0 0 3px #e8b64c}
@@ -498,7 +515,7 @@ footer{border-top:5px solid var(--sun);background:var(--jadeD);color:#ffe9a8;fon
 
 <section class="view" id="v-grammatica">
  <h2>Grammatica</h2>
- <p class="lead">Gli esercizi vengono dalle tue presentazioni A1, A2 e B1. Oltre agli esercizi con la regola ci sono i giochi: quiz a tempo, vero o falso, abbinamenti, acchiappa la talpa, raggruppa, ruota delle strutture e flashcard.</p>
+ <p class="lead">Gli esercizi vengono dalle tue presentazioni A1, A2 e B1. Oltre agli esercizi con la regola ci sono 14 giochi: quiz a tempo, vero o falso, abbinamenti, acchiappa la talpa, raggruppa, ruota, flashcard, riordina la frase, palloncini, trova l'errore, parola mancante, apri la scatola e memory.</p>
  <div class="row" style="margin:0 0 12px"><div class="seg" id="glv"></div></div>
  <div class="row" style="margin:0 0 16px"><select id="gtop" aria-label="Argomento" style="flex:1;min-width:240px"></select>
   <label class="chk"><input type="checkbox" id="gpy" checked> Pinyin</label></div>
@@ -1144,6 +1161,89 @@ $('#gw').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return
    const target=360-((k+.5)*360/n);gw.rot=gw.rot-(gw.rot%360)+360*5+target;gwRender();gw.tos=[setTimeout(()=>{gw.pick=k;gwRender();speak(gw.F[k].s.replace(/[^㐀-鿿]/g,''))},3300)];return}
   if(w==='ex'){gw.ex=true;gwRender();const ex=gw.F[gw.pick].t.items[0];if(ex)speak(gplain(ex.w));return}}
  if(gm==='cards'){if(w==='flip'){gw.flip=!gw.flip;if(gw.flip)speak(gplain(gw.it[gw.n].w))}if(w==='next'){gw.n=(gw.n+1)%gw.it.length;gw.flip=false}if(w==='prev'){gw.n=(gw.n-1+gw.it.length)%gw.it.length;gw.flip=false}if(w==='say')speak(gplain(gw.it[gw.n].w));gwRender()}};
+/* ---------- nuovi giochi di grammatica (stile Wordwall) ---------- */
+GM.push(['uj','🧩','Riordina la frase'],['bal','🎈','Palloncini'],['err','🔍','Trova l\'errore'],['mw','✍️','Parola mancante'],['box','🎁','Apri la scatola'],['mem','🧠','Memory']);
+const gwW=w=>w.filter(x=>!isP(x));
+const gwTile=(w,p)=>`<span class="hzs">${rb(w,p)}</span>`;
+const NG={
+ uj:{start(){const S=shuf(gpool().filter(x=>{const n=gwW(x.w).length;return n>=3&&n<=8&&x.it}));if(S.length<2)return gwEmpty('Servono più frasi: scegli "Tutto il livello".');
+   gw={S:S.slice(0,8),n:0,sc:0,t:0,err:0};NG.uj.load();gwT=setInterval(()=>{gw.t++;const c=$('#gwclock');if(c)c.textContent=gw.t+' s'},1000);NG.uj.render()},
+  load(){const it=gw.S[gw.n],idx=it.w.map((w,i)=>i).filter(i=>!isP(it.w[i]));let sh=shuf(idx);for(let k=0;k<6&&sh.join()===idx.join();k++)sh=shuf(idx);gw.idx=idx;gw.pool=sh;gw.ord=[];gw.res=null},
+  render(){if(gw.n>=gw.S.length)return gwEnd(`Fatto in ${gw.t} secondi!`,`Frasi giuste al primo colpo: ${gw.sc} / ${gw.S.length}`);const it=gw.S[gw.n];
+   $('#gw').innerHTML=`<div class="gwtop"><span>${gw.n+1} / ${gw.S.length}</span><span id="gwclock">${gw.t} s</span><span>⭐ ${gw.sc}</span></div><div class="lab">${esc(it.tn)}</div>
+   <p class="itx" style="font-size:17px">${esc(it.it)}</p><div class="ujline ${gw.res||''}">${gw.ord.map((i,k)=>`<button class="tile" data-uo="${k}">${rb(it.w[i],it.p[i])}</button>`).join('')||'<span class="muted">Tocca le parole in ordine…</span>'}</div>
+   <div class="opts" style="justify-content:flex-start">${gw.pool.map(i=>gw.ord.includes(i)?'':`<button class="tile" data-up="${i}">${rb(it.w[i],it.p[i])}</button>`).join('')}</div>
+   ${gw.res==='n'?`<p class="gwfb n">Non è l'ordine giusto: tocca una parola in alto per toglierla e riprova.</p>`:''}${gw.res==='y'?`<p class="gwfb y">对！Duì!</p>`:''}`;$('#gw').classList.toggle('nopy',!$('#gpy').checked)},
+  click(b){const it=gw.S[gw.n];if(gw.res==='y')return;
+   if(b.dataset.up!=null){gw.ord.push(+b.dataset.up);gw.res=null;if(gw.ord.length===gw.idx.length){const ok=gw.ord.map(i=>it.w[i]).join()===gw.idx.map(i=>it.w[i]).join();
+     if(ok){gw.res='y';if(!gw.miss)gw.sc++;gw.miss=false;speak(gplain(it.w));NG.uj.render();gw.tos=[setTimeout(()=>{gw.n++;if(gw.n<gw.S.length)NG.uj.load();NG.uj.render()},1400)];return}
+     gw.res='n';gw.miss=true;gw.err++}NG.uj.render();return}
+   if(b.dataset.uo!=null){gw.ord.splice(+b.dataset.uo,1);gw.res=null;NG.uj.render()}}},
+ bal:{start(){const C=shuf(gpool().filter(gcOK));if(C.length<3)return gwEmpty('Servono almeno 3 frasi da completare: scegli "Tutto il livello".');gw={C:C.slice(0,10),n:0,sc:0,lives:3,popped:new Set(),done:false};NG.bal.render()},
+  render(){if(gw.lives<=0)return gwEnd(`Hai finito le vite! Punti: ${gw.sc}`);if(gw.n>=gw.C.length)return gwEnd(`Bravo! Punti: ${gw.sc}`,`Vite rimaste: ${'❤️'.repeat(gw.lives)}`);
+   const q=gw.C[gw.n];if(gw.ordN!==gw.n){gw.ordN=gw.n;gw.ord=shuf(q.o.map((o,j)=>j))}const cols=['#e03131','#f08c00','#2f9e44','#1971c2','#9c36b5','#e64980'];
+   $('#gw').innerHTML=`<div class="gwtop"><span>${'❤️'.repeat(gw.lives)}${'🤍'.repeat(3-gw.lives)}</span><span>${gw.n+1} / ${gw.C.length}</span><span>⭐ ${gw.sc}</span></div>
+   <p style="margin-top:0"><b>Scoppia il palloncino con la parola giusta!</b></p><div class="lab">${esc(q.tn)}</div>
+   <div class="sent">${q.w.map((w,i)=>i===q.a?(gw.done?`<span class="blank y">${esc(w)}</span>`:'<span class="blank">&nbsp;</span>'):rb(w,q.p[i])).join('')}</div><p class="itx">${esc(q.it||'')}</p>
+   <div class="balloons">${gw.ord.map((j,k)=>`<button class="balloon ${gw.popped.has(j)?(j===0?'pop y':'pop'):''}" data-bl="${j}" style="--c:${cols[k%cols.length]};--d:${(k*.7)%2.1}s" ${gw.popped.has(j)||gw.done?'disabled':''}><span>${esc(q.o[j])}</span></button>`).join('')}</div>`},
+  click(b){if(b.dataset.bl==null||gw.done)return;const j=+b.dataset.bl,q=gw.C[gw.n];gw.popped.add(j);
+   if(j===0){gw.done=true;gw.sc+=gw.popped.size===1?100:50;speak(gplain(q.w));NG.bal.render();gw.tos=[setTimeout(()=>{gw.n++;gw.done=false;gw.popped=new Set();NG.bal.render()},1500)]}
+   else{gw.lives--;speak('不对');NG.bal.render()}}},
+ err:{start(){const C=shuf(gpool().filter(gcOK));if(C.length<3)return gwEmpty('Servono almeno 3 frasi da completare: scegli "Tutto il livello".');gw={C:C.slice(0,10),n:0,sc:0,ans:null};NG.err.load();NG.err.render()},
+  load(){gw.cur=gwrong(gw.C[gw.n]);gw.ans=null},
+  render(){if(gw.n>=gw.C.length)return gwEnd(`Errori trovati: ${gw.sc} / ${gw.C.length}`);const it=gw.C[gw.n],s=gw.cur;
+   $('#gw').innerHTML=`<div class="gwtop"><span>${gw.n+1} / ${gw.C.length}</span><span>🔍 ${gw.sc}</span></div><p style="margin-top:0"><b>In questa frase c'è una parola sbagliata: toccala!</b></p><div class="lab">${esc(it.tn)}</div>
+   <div class="errline">${s.w.map((w,i)=>isP(w)?`<span class="p">${esc(w)}</span>`:`<button class="tile ${gw.ans==null?'':i===it.a?'ok':i===gw.ans?'no':''}" data-er="${i}" ${gw.ans!=null?'disabled':''}>${rb(w,s.p[i])}</button>`).join('')}</div>
+   <p class="itx">${esc(it.it||'')}</p>${gw.ans!=null?`<p class="gwfb ${gw.ans===it.a?'y':'n'}">${gw.ans===it.a?'对！Duì!':'不对 Bú duì.'} La frase giusta è:</p><div class="sent">${gsentH(it.w,it.p)}</div><div class="row"><button class="pri" data-w2="next">Avanti ▶</button></div>`:''}`;$('#gw').classList.toggle('nopy',!$('#gpy').checked)},
+  click(b){if(b.dataset.er!=null&&gw.ans==null){gw.ans=+b.dataset.er;if(gw.ans===gw.C[gw.n].a)gw.sc++;speak(gplain(gw.C[gw.n].w));NG.err.render();return}
+   if(b.dataset.w2==='next'){gw.n++;if(gw.n<gw.C.length)NG.err.load();NG.err.render()}}},
+ mw:{start(){const C=shuf(gpool().filter(gcOK));if(C.length<3)return gwEmpty('Servono almeno 3 frasi da completare: scegli "Tutto il livello".');gw={C,round:0,sc:0,tot:0};NG.mw.load();NG.mw.render()},
+  load(){const S=gw.C.slice(gw.round*4,gw.round*4+4);if(S.length<2){gw.over=true;return}gw.S=S;gw.put={};gw.sel=-1;gw.chk=false;
+   const extra=shuf(S.flatMap(x=>x.o.slice(1)).filter(o=>!S.some(x=>x.o[0]===o)))[0];gw.bank=shuf(S.map((x,i)=>({w:x.o[0],i})).concat(extra?[{w:extra,i:-1}]:[]))},
+  render(){if(gw.over)return gwEnd(`Parole giuste: ${gw.sc} / ${gw.tot}`);
+   const used=new Set(Object.values(gw.put));
+   $('#gw').innerHTML=`<div class="gwtop"><span>Gruppo ${gw.round+1}</span><span>✍️ ${gw.sc} / ${gw.tot}</span></div><p style="margin-top:0"><b>Tocca una parola, poi lo spazio dove va.</b> Attenzione: una parola è in più!</p>
+   <div class="opts mwbank" style="justify-content:flex-start">${gw.bank.map((o,k)=>used.has(k)?'':`<button class="tile ${gw.sel===k?'sel':''}" data-mb="${k}" ${gw.chk?'disabled':''}>${esc(o.w)}</button>`).join('')}</div>
+   ${gw.S.map((x,i)=>{const k=gw.put[i];return `<div class="mwrow"><div class="sent" style="margin:0">${x.w.map((w,j)=>j===x.a?`<button class="blank mwslot ${gw.chk?(k!=null&&gw.bank[k].i===i?'y':'n'):''}" data-ms="${i}" ${gw.chk?'disabled':''}>${k!=null?esc(gw.bank[k].w):'&nbsp;&nbsp;&nbsp;'}</button>`:rb(w,x.p[j])).join('')}</div><p class="itx" style="margin:2px 0 0">${esc(x.it||'')}${gw.chk&&!(k!=null&&gw.bank[k].i===i)?` · <b>${esc(x.o[0])}</b>`:''}</p></div>`}).join('')}
+   <div class="row">${gw.chk?'<button class="pri" data-w2="next">Avanti ▶</button>':Object.keys(gw.put).length===gw.S.length?'<button class="pri" data-w2="chk">Controlla</button>':''}</div>`;$('#gw').classList.toggle('nopy',!$('#gpy').checked)},
+  click(b){if(b.dataset.mb!=null){gw.sel=+b.dataset.mb;NG.mw.render();return}
+   if(b.dataset.ms!=null){const i=+b.dataset.ms;if(gw.sel>=0){gw.put[i]=gw.sel;gw.sel=-1}else delete gw.put[i];NG.mw.render();return}
+   if(b.dataset.w2==='chk'){gw.chk=true;gw.S.forEach((x,i)=>{gw.tot++;if(gw.put[i]!=null&&gw.bank[gw.put[i]].i===i)gw.sc++});NG.mw.render();return}
+   if(b.dataset.w2==='next'){gw.round++;NG.mw.load();NG.mw.render()}}},
+ box:{start(){const P=gpool(),C=P.filter(gcOK),R=P.filter(x=>x.it&&gwW(x.w).length>=2);if(C.length+R.length<4)return gwEmpty('Servono più esercizi: scegli "Tutto il livello".');
+   const Q=shuf([...shuf(C).slice(0,8).map(x=>({t:'c',x})),...shuf(R).slice(0,6).map(x=>({t:Math.random()<.5?'tr':'vf',x,good:Math.random()<.5}))]).slice(0,12);
+   gw={Q,st:Q.map(()=>''),open:-1,ans:null,sc:0};NG.box.render()},
+  render(){const done=gw.st.filter(Boolean).length;
+   if(gw.open<0){if(done===gw.Q.length)return gwEnd(`Hai aperto tutte le scatole! ${gw.sc} / ${gw.Q.length}`);
+    $('#gw').innerHTML=`<div class="gwtop"><span>Apri una scatola!</span><span>🎁 ${gw.sc} / ${done}</span></div><div class="boxes">${gw.Q.map((q,i)=>`<button class="gbox ${gw.st[i]}" data-bx="${i}" ${gw.st[i]?'disabled':''}>${gw.st[i]==='y'?'✅':gw.st[i]==='n'?'❌':i+1}</button>`).join('')}</div>`;return}
+   const q=gw.Q[gw.open],x=q.x;let h=`<div class="gwtop"><span>Scatola ${gw.open+1}</span><span>🎁 ${gw.sc}</span></div><div class="lab">${esc(x.tn)}</div>`;
+   if(q.t==='c'){if(!q.ord)q.ord=shuf(x.o.map((o,j)=>j));h+=`<p><b>Completa la frase</b></p><div class="sent">${x.w.map((w,i)=>i===x.a?(gw.ans!=null?`<span class="blank ${gw.ans===0?'y':'n'}">${esc(w)}</span>`:'<span class="blank">&nbsp;</span>'):rb(w,x.p[i])).join('')}</div><p class="itx">${esc(x.it||'')}</p>
+    <div class="opts" style="justify-content:flex-start">${q.ord.map(j=>`<button class="tile" data-ba="${j}" ${gw.ans!=null?'disabled':''} style="${gw.ans!=null&&j===0?'background:#d3f9d8':gw.ans===j?'background:#ffe3e3':''}">${esc(x.o[j])}</button>`).join('')}</div>`}
+   if(q.t==='tr'){if(!q.opts){const others=shuf(gpool().filter(y=>y.it&&y.it!==x.it)).slice(0,2).map(y=>y.it);q.opts=shuf([x.it,...others])}
+    h+=`<p><b>Che cosa vuol dire?</b></p><div class="sent">${gsentH(x.w,x.p)}</div><div class="opts" style="flex-direction:column;align-items:stretch">${q.opts.map((o,j)=>`<button data-ba="${o===x.it?0:j+1}" ${gw.ans!=null?'disabled':''} style="text-align:left;${gw.ans!=null&&o===x.it?'background:#d3f9d8':''}">${esc(o)}</button>`).join('')}</div>`}
+   if(q.t==='vf'){if(!q.s)q.s=q.good||!gcOK(x)?{w:x.w,p:x.p}:gwrong(x);const good=q.s.w===x.w;q.realGood=good;
+    h+=`<p><b>La frase è giusta o sbagliata?</b></p><div class="sent">${gsentH(q.s.w,q.s.p)}</div><p class="itx">${esc(x.it||'')}</p><div class="vfb"><button class="pri" data-ba="${good?0:1}" ${gw.ans!=null?'disabled':''}>✔ Giusta</button><button data-ba="${good?1:0}" style="background:#c8102e;color:#fff" ${gw.ans!=null?'disabled':''}>✘ Sbagliata</button></div>`}
+   if(gw.ans!=null)h+=`<p class="gwfb ${gw.ans===0?'y':'n'}">${gw.ans===0?'对！Duì!':'不对 Bú duì.'}</p>${q.t==='vf'&&!q.realGood?`<div class="sent">${gsentH(x.w,x.p)}</div>`:''}<div class="row"><button class="pri" data-w2="close">Torna alle scatole</button></div>`;
+   $('#gw').innerHTML=h;$('#gw').classList.toggle('nopy',!$('#gpy').checked)},
+  click(b){if(b.dataset.bx!=null){gw.open=+b.dataset.bx;gw.ans=null;NG.box.render();return}
+   if(b.dataset.ba!=null&&gw.ans==null){gw.ans=+b.dataset.ba;gw.st[gw.open]=gw.ans===0?'y':'n';if(gw.ans===0)gw.sc++;speak(gplain(gw.Q[gw.open].x.w));NG.box.render();return}
+   if(b.dataset.w2==='close'){gw.open=-1;NG.box.render()}}},
+ mem:{start(){const S=shuf(gpool().filter(x=>x.it&&gplain(x.w).length<=12&&x.it.length<=48));const seen=new Set(),P=[];S.forEach(x=>{if(P.length<6&&!seen.has(x.it)){seen.add(x.it);P.push(x)}});
+   if(P.length<3)return gwEmpty('Servono più frasi brevi con la traduzione.');gw={P,cards:shuf(P.flatMap((x,i)=>[{i,z:'hz'},{i,z:'it'}])),open:[],ok:new Set(),moves:0,t:0,lock:false};
+   gwT=setInterval(()=>{gw.t++;const c=$('#gwclock');if(c)c.textContent=gw.t+' s'},1000);NG.mem.render()},
+  render(){if(gw.ok.size===gw.P.length)return gwEnd(`Tutte le coppie in ${gw.moves} mosse e ${gw.t} secondi!`);
+   $('#gw').innerHTML=`<div class="gwtop"><span>Trova le coppie: frase e traduzione</span><span id="gwclock">${gw.t} s</span></div><div class="memgrid">${gw.cards.map((c,k)=>{const up=gw.open.includes(k)||gw.ok.has(c.i),x=gw.P[c.i];
+    return `<button class="memc ${up?'up':''} ${gw.ok.has(c.i)?'ok':''}" data-mc="${k}" ${gw.ok.has(c.i)?'disabled':''}>${up?(c.z==='hz'?`<span class="hz">${esc(gplain(x.w))}</span>`:`<span>${esc(x.it)}</span>`):'<span class="q">?</span>'}</button>`}).join('')}</div><p class="muted">Mosse: ${gw.moves}</p>`},
+  click(b){if(b.dataset.mc==null||gw.lock)return;const k=+b.dataset.mc;if(gw.open.includes(k))return;gw.open.push(k);const c=gw.cards[k];if(c.z==='hz')speak(gplain(gw.P[c.i].w));
+   if(gw.open.length===2){gw.moves++;const [a,b2]=gw.open.map(j=>gw.cards[j]);if(a.i===b2.i){gw.ok.add(a.i);gw.open=[];NG.mem.render();return}
+    gw.lock=true;NG.mem.render();gw.tos=[setTimeout(()=>{gw.open=[];gw.lock=false;NG.mem.render()},1100)];return}
+   NG.mem.render()}}
+};
+{const _s=gwStart;gwStart=function(){if(NG[gm]){gw={};return NG[gm].start()}return _s()};
+ const _r=gwRender;gwRender=function(){if(NG[gm])return NG[gm].render&&NG[gm].render();return _r()}}
+$('#gw').addEventListener('click',e=>{if(!NG[gm])return;const b=e.target.closest('button');if(!b||b.disabled)return;e.stopImmediatePropagation();
+ if(b.dataset.w==='again'){gwStop();gwStart();return}NG[gm].click(b)},true);
+renderGModes();
 function renderG(){renderGNav();renderGX();renderGList();renderGModes();if(gm!=='ex'){gwStop();gwStart()}}
 const gclean=a=>(Array.isArray(a)?a:[]).filter(it=>it&&Array.isArray(it.w)&&(it.k==='c'||it.k==='r')).map(it=>{const w=it.w.map(String),o={k:it.k,n:String(it.n||'Esercizi'),w,p:w.map((x,i)=>String((it.p||[])[i]||'')),it:String(it.it||''),x:String(it.x||'')};
  if(it.k==='c'){o.a=Math.max(0,Math.min(w.length-1,+it.a||0));o.o=(Array.isArray(it.o)?it.o:[w[o.a]]).map(String);o.op=o.o.map((x,j)=>String((it.op||[])[j]||''))}return o});
@@ -1229,6 +1329,8 @@ function openPY(i){const u=PYU[i];pyc=u;$('#pylist').hidden=true;const d=$('#pyd
  <div class="card"><h3>Le parole</h3><div class="pytiles">${u.words.map(x=>`<button data-say="${esc(x[0])}"><span class="lb" style="font-size:18px">${esc(pyw(x[1]))}</span><span class="hz">${esc(x[0])}</span><small>${esc(x[2])}</small></button>`).join('')}</div></div>
  <h3 class="pysec">4 · ✏️ Esercizi e compiti</h3>
  <div class="card"><h3>Esercizi di ascolto</h3><p class="muted">Tocca 🔊, ascolta e scegli. Serve l'audio del telefono acceso.</p><div id="pyq"></div></div>
+ <div class="card"><h3>🎙️ Registrati e confronta</h3><p class="muted">Ascolta il modello, registrati e poi confronta: senti prima il modello e subito dopo la tua voce. La registrazione resta solo sul tuo telefono.</p>
+ <div class="reclist">${u.words.map((x,k)=>`<div class="recrow"><div class="recw"><span class="hz">${esc(x[0])}</span><span class="lb">${esc(pyw(x[1]))}</span><small>${esc(x[2])}</small></div><div class="recb"><button data-rc="say" data-k="${k}" aria-label="Ascolta il modello">🔊</button><button data-rc="rec" data-k="${k}" class="recbtn">⏺ Registra</button><button data-rc="me" data-k="${k}" disabled aria-label="Ascolta la mia voce">▶ Io</button><button data-rc="cmp" data-k="${k}" disabled class="pri">🔁 Confronta</button></div></div>`).join('')}</div><p class="muted" id="recmsg" style="margin:8px 0 0"></p></div>
  <div class="card"><h3>📝 Compiti per casa</h3><ol class="pyhw">${u.hw.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>
  ${i<PYU.length-1?`<button class="pri" data-pnext="${i+1}" style="margin:4px 0 20px">Lezione successiva: ${esc(PYU[i+1].t)} ›</button>`:''}`;
  pyStart('mix');pyvLoad(0);scrollTo({top:0})}
@@ -1247,6 +1349,7 @@ $('#pydetail').onclick=e=>{const t=e.target;
  const pv=t.closest('[data-pv]');if(pv){pyvLoad(+pv.dataset.pv);return}
  if(t.closest('[data-pva]')){$('#pyvov').hidden=true;try{pyvP.playVideo()}catch(e){}return}
  const pn=t.closest('[data-pnext]');if(pn){openPY(+pn.dataset.pnext);return}
+ const rc=t.closest('[data-rc]');if(rc){recAct(rc);return}
  const m=t.closest('[data-pm]');if(m){pyStart(m.dataset.pm);return}
  const a=t.closest('[data-pa]');if(a){const q=pyS.q[pyS.n];if(a.dataset.pa==='play'&&q)speak(q.say);if(a.dataset.pa==='next'){pyS.n++;pyS.ans=null;pyRender();const q2=pyS.q[pyS.n];if(q2)setTimeout(()=>speak(q2.say),200)}if(a.dataset.pa==='again')pyStart(pyS.m);return}
  const o=t.closest('[data-po]');if(o&&pyS.ans==null){pyS.ans=+o.dataset.po;if(pyS.ans===pyS.q[pyS.n].ok)pyS.sc++;pyRender();return}
@@ -1717,6 +1820,48 @@ $('#wout').onchange=wShow;$('#wsol').onclick=()=>{if(!writer)return;try{writer.c
 $('#wgo').onclick=()=>{const t=$('#wfree').value;const cs=[...t].filter(isHan);if(!cs.length){$('#wmsg').textContent='Scrivi almeno un carattere cinese.';return}
  wLoadSet(cs.filter((c,i)=>cs.indexOf(c)===i).map(c=>({c,w:c,p:DICT[c]?DICT[c][0]:'',it:DICT[c]?DICT[c][1]:''})))};
 addEventListener('hashchange',()=>{if(location.hash==='#scrivi')initWrite()});
+
+/* registrati e confronta */
+let recMap={},recMR=null,recK=null,recTO=null;
+function recUI(){document.querySelectorAll('#pydetail [data-rc]').forEach(b=>{const k=+b.dataset.k,a=b.dataset.rc;
+ if(a==='rec'){const on=recMR&&recK===k;b.textContent=on?'⏹ Stop':(recMap[k]?'⏺ Rifai':'⏺ Registra');b.classList.toggle('on',!!on)}
+ if(a==='me'||a==='cmp')b.disabled=!recMap[k]})}
+function recSay(t,cb){try{const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=.8;let done=false;const go=()=>{if(!done){done=true;cb&&cb()}};u.onend=()=>setTimeout(go,250);speechSynthesis.cancel();speechSynthesis.speak(u);setTimeout(go,1200+t.length*700)}catch(e){cb&&cb()}}
+async function recAct(b){const k=+b.dataset.k,a=b.dataset.rc,w=pyc.words[k],msg=$('#recmsg');
+ if(a==='say'){speak(w[0]);return}
+ if(a==='me'){if(recMap[k])new Audio(recMap[k]).play();return}
+ if(a==='cmp'){if(recMap[k])recSay(w[0],()=>new Audio(recMap[k]).play());return}
+ if(a==='rec'){if(recMR){const same=recK===k;recMR.stop();if(same)return}
+  if(!navigator.mediaDevices||!window.MediaRecorder){msg.textContent='Questo browser non permette di registrare. Prova con Chrome o Safari aggiornati.';return}
+  let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){msg.textContent='Per registrarti devi permettere al sito di usare il microfono (te lo chiede il telefono).';return}
+  msg.textContent='Parla ora… (si ferma da solo dopo 5 secondi)';const mr=new MediaRecorder(st),ch=[];
+  mr.ondataavailable=e=>{if(e.data&&e.data.size)ch.push(e.data)};
+  mr.onstop=()=>{clearTimeout(recTO);st.getTracks().forEach(x=>x.stop());if(ch.length){if(recMap[k])URL.revokeObjectURL(recMap[k]);recMap[k]=URL.createObjectURL(new Blob(ch,{type:mr.mimeType||'audio/webm'}));msg.textContent='Fatto! Tocca 🔁 Confronta.'}recMR=null;recK=null;recUI()};
+  recMR=mr;recK=k;mr.start();recUI();recTO=setTimeout(()=>{if(recMR===mr)mr.stop()},5000)}}
+/* condividi: link diretto a una pagina */
+const SHV={ci:'lezioni',rd:'testi',py:'pinyin',kv:'bambini',ku:'bambini',qz:'quiz',sg:'canzoni'};
+function addShare(sel,type,key,title){const b=$(sel);if(!b)return;const n=b.nextElementSibling;if(n&&n.classList.contains('shrbtn'))n.remove();
+ b.insertAdjacentHTML('afterend',`<button class="shrbtn" data-shr="${esc(type+':'+key)}" data-tt="${esc(title)}">🔗 Condividi</button>`)}
+function shrToast(t){let el=$('#shrtoast');if(!el){el=document.createElement('div');el.id='shrtoast';document.body.appendChild(el)}el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),3500)}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-shr]');if(!b)return;e.stopPropagation();
+ const k=b.dataset.shr,url=location.origin+location.pathname+'?apri='+encodeURIComponent(k)+'#'+SHV[k.split(':')[0]],tt=b.dataset.tt;
+ if(navigator.share){try{await navigator.share({title:'慢慢来 · '+tt,text:tt,url});return}catch(x){if(x&&x.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(url);shrToast('Link copiato! Incollalo su WhatsApp o dove vuoi.')}catch(x){shrToast(url)}},true);
+{ const _ci=openCI;openCI=function(i){_ci(i);const l=CI.lessons[i];addShare('#ciback','ci',l.id,l.tc+' · '+l.t)};
+ const _py=openPY;openPY=function(i){_py(i);const u=PYU[i];addShare('#pyback','py',u.id,'Pinyin · '+u.n+': '+u.t)};
+ const _kv=openKV;openKV=function(i,keep){_kv(i,keep);const v=KV[i];addShare('#kvback','kv',v[1],kvT(v).join(' · '))};
+ const _ku=openKU;openKU=function(i){_ku(i);const u=KU[i];addShare('#kback','ku',u.id,u.hz+' · '+u.it)};
+ const _sg=openSG;openSG=function(i){_sg(i);const s=SG[i];addShare('#sgback','sg',s.id,s.hz+' · '+s.it)};
+ const _rq=renderQZ;renderQZ=function(){_rq();addShare('#qzback','qz',qzc.id,qzc.t+' · '+qzc.it)};
+ const _rz=renderZod;renderZod=function(){_rz();addShare('#qzback','qz',qzc.id,qzc.t+' · '+qzc.it)};
+ const _rt=renderText;renderText=function(){_rt();const x=TEXTS[ti];addShare('#tback','rd',x.n,x.n+' · '+x.it)};}
+function openShared(){const q=new URLSearchParams(location.search).get('apri');if(!q)return;const i=q.indexOf(':'),t=q.slice(0,i),k=q.slice(i+1);
+ const F={ci:()=>{const j=CI.lessons.findIndex(l=>l.id===k);if(j>=0)openCI(j)},py:()=>{const j=PYU.findIndex(u=>u.id===k);if(j>=0)openPY(j)},
+  kv:()=>{const j=KV.findIndex(v=>v[1]===k);if(j>=0)openKV(j)},ku:()=>{const j=KU.findIndex(u=>u.id===k);if(j>=0)openKU(j)},
+  sg:()=>{const j=SG.findIndex(s=>s.id===k);if(j>=0)openSG(j)},qz:()=>{const j=QZ.findIndex(z=>z.id===k);if(j>=0)openQZ(j)},
+  rd:()=>{const j=TEXTS.findIndex(x=>x.n===k);if(j>=0){ti=j;renderText();$('#tlib').hidden=true;$('#treader').hidden=false}}};
+ if(!F[t])return;if(location.hash!=='#'+SHV[t]){history.replaceState(null,'',location.pathname+location.search+'#'+SHV[t]);route()}
+ try{F[t]()}catch(e){}scrollTo({top:0});history.replaceState(null,'',location.pathname+'#'+SHV[t])}
 /* ---------- navigazione ---------- */
 const VIEWS=['home','crediti','video','lezioni','bambini','scrivi','testi','pinyin','canzoni','quiz','vocaboli','grammatica','editor'];
 function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'home';
@@ -1735,7 +1880,7 @@ try{const q=new URLSearchParams(location.search).get('l');if(q){const d=JSON.par
  loadYT(d.v,ps)}}}catch(e){}
 try{const g=new URLSearchParams(location.search).get('g');if(g){const a=gclean(JSON.parse(b64d(g)));if(a.length){mine=a;gsave();glv='mine';gt=0}}}catch(e){}
 gstart();renderG();renderCIList();
-$('#cich').onclick=e=>{const b=e.target.closest('button');if(!b)return;CIF=b.dataset.ch||null;renderCIList()};renderKUnits();renderKV();renderSG();renderPYList();renderQZList();if(location.hash==='#scrivi')initWrite();
+$('#cich').onclick=e=>{const b=e.target.closest('button');if(!b)return;CIF=b.dataset.ch||null;renderCIList()};renderKUnits();renderKV();renderSG();renderPYList();renderQZList();if(location.hash==='#scrivi')initWrite();openShared();
 }
 </script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
